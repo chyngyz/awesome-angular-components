@@ -1,10 +1,12 @@
+
+
 # ![AngularJS](https://angular.io/resources/images/logos/standard/shield-large.png)
 
 # Awesome Angular (v2^) Components Catalog - This project is no longer supported. Please refer to [Angular Components](http://devarchy.com/angular-components)
 
 > Catalog of Angular components / modules / libraries
 
- - Contributions welcome, see [contribution guide](contribute.md)
+ - Contributions welcome, see [contribution guide](contribute.md) and [code of conduct](code_of_conduct.md)
  
 > A curated list of helpful material to start learning Angular - [Angular 2 Education](https://github.com/timjacobi/angular2-education)
 
